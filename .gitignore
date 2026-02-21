@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temp files
+*.tmp
+*.log
+*.bak
+
+# Environment
+.env
+.env.local
+
+# Video files (too large for git)
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wmv
+
+# PDF report (original submission)
+*.pdf
